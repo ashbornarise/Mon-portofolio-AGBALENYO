@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/qume9564/public_html/
+    - /bin/cp -R * $DEPLOYPATH
