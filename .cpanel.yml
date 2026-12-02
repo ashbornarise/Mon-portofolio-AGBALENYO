@@ -1,5 +1,5 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/qume9564/public_html/
+    - export DEPLOYPATH=/home/qume9564/clementagbalenyokokou.fr/
     - /bin/cp -R * $DEPLOYPATH
