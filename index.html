@@ -7,36 +7,33 @@
 <meta name="description" content="Portfolio de Clément Agbalenyo, étudiant en BUT GMP (parcours SNRV) à l'IUT de Saint-Denis : simulation, conception mécanique (CAO), mécatronique, usinage CNC et outils numériques. Projets dont APIS, robot autonome conçu en CAO paramétrique.">
 <meta name="author" content="Clément Agbalenyo">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0F3D47">
+<meta name="theme-color" content="#ffffff">
 
-<!-- ====== SEO / partage — remplacer SITE_URL par l'URL finale ======
-     (sous-domaine Vercel pour commencer, ex. https://agbalenyoclement.vercel.app ;
-      plus tard, ton nom de domaine perso.) -->
-<link rel="canonical" href="https://agbalenyoclement.vercel.app/">
+<link rel="canonical" href="https://clementagbalenyokokou.fr/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Clément Agbalenyo">
 <meta property="og:title" content="Clément Agbalenyo — Ingénierie, simulation & mécatronique">
 <meta property="og:description" content="Simulation, CAO, mécatronique, usinage CNC. Portfolio et projets de Clément Agbalenyo.">
-<meta property="og:url" content="https://agbalenyoclement.vercel.app/">
-<meta property="og:image" content="https://agbalenyoclement.vercel.app/assets/og.jpg">
+<meta property="og:url" content="https://clementagbalenyokokou.fr/">
+<meta property="og:image" content="https://clementagbalenyokokou.fr/assets/og-monochrome.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Clément Agbalenyo — Ingénierie, simulation & mécatronique">
 <meta name="twitter:description" content="Simulation, CAO, mécatronique, usinage CNC. Portfolio et projets.">
-<meta name="twitter:image" content="https://agbalenyoclement.vercel.app/assets/og.jpg">
+<meta name="twitter:image" content="https://clementagbalenyokokou.fr/assets/og-monochrome.jpg">
 
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" href="/assets/favicon.png" type="image/png" sizes="256x256">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Clément Agbalenyo",
-  "url": "https://agbalenyoclement.vercel.app/",
-  "image": "https://agbalenyoclement.vercel.app/assets/og.jpg",
+  "url": "https://clementagbalenyokokou.fr/",
+  "image": "https://clementagbalenyokokou.fr/assets/photo-gray.jpg",
   "jobTitle": "Étudiant ingénieur — simulation & mécatronique",
   "description": "Simulation, conception mécanique (CAO), mécatronique et usinage CNC.",
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "IUT de Saint-Denis (BUT GMP, parcours SNRV)" },
@@ -49,32 +46,28 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
-   Thème unique — clair, net, pro.
-   Fond #F4F8FA · Texte/boutons/diagrammes bleu pétrole #0F3D47
-   · Accent soft peach #F59E7B · ombres douces.
+   Thème unique — noir et blanc, net et professionnel.
    ============================================================ */
 :root{
-  --bg:#F4F8FA;              /* fond du site */
-  --surface:#ffffff;         /* cartes, nav, panneaux */
+  --bg:#ffffff;
+  --surface:#ffffff;
   --paper:#ffffff;
-  --bg2:#eaf1f4;             /* surface légèrement teintée */
-  --ink:#0F3D47;             /* bleu pétrole — texte, boutons, diagrammes */
-  --muted:#5b7d84;           /* pétrole adouci — texte secondaire */
-  --stone:#8aa4ab;
-  --accent:#F59E7B;          /* soft peach — accent (aplats, soulignés, points) */
-  --accent-ink:#c75c38;      /* peach profond — texte accent (WCAG AA sur clair) */
-  --accent-soft:rgba(245,158,123,.22);
-  /* alias conservés pour les composants existants */
+  --bg2:#f3f3f3;
+  --ink:#111111;
+  --muted:#555555;
+  --stone:#777777;
+  --accent:#d9d9d9;
+  --accent-ink:#111111;
+  --accent-soft:rgba(0,0,0,.12);
   --glow:var(--accent-ink);
   --glow-bright:var(--accent);
   --glow-soft:var(--accent-soft);
   --glass:#ffffff;
-  --glass-brd:rgba(15,61,71,.12);
-  --neo-light:#ffffff; --neo-dark:rgba(15,61,71,.10);
-  /* ombres douces (sous boutons et sections) */
-  --soft-sh:0 10px 26px rgba(15,61,71,.10);
-  --soft-sh-h:0 18px 40px rgba(15,61,71,.16);
-  --btn-sh:0 8px 18px rgba(15,61,71,.16);
+  --glass-brd:rgba(0,0,0,.14);
+  --neo-light:#ffffff; --neo-dark:rgba(0,0,0,.10);
+  --soft-sh:0 10px 26px rgba(0,0,0,.10);
+  --soft-sh-h:0 18px 40px rgba(0,0,0,.16);
+  --btn-sh:0 8px 18px rgba(0,0,0,.16);
   --r:24px;
   --r-sm:16px;
   --maxw:1180px;
@@ -111,7 +104,7 @@ section{padding:clamp(56px,10vh,110px) 0}
   padding:10px 14px;border-radius:999px;
   background:var(--paper);
   border:1px solid var(--glass-brd);
-  box-shadow:0 10px 30px rgba(15,61,71,.12), inset 0 1px 0 rgba(255,255,255,.9);
+  box-shadow:0 10px 30px rgba(0,0,0,.12), inset 0 1px 0 rgba(255,255,255,.9);
   transition:padding .4s var(--spring),top .4s var(--spring),gap .4s var(--spring);
   max-width:calc(100vw - 28px);
 }
@@ -130,9 +123,14 @@ section{padding:clamp(56px,10vh,110px) 0}
   content:"";position:absolute;left:15px;right:15px;bottom:4px;height:2px;border-radius:2px;
   background:var(--glow-bright);box-shadow:0 0 10px var(--glow-soft);
 }
-@media(max-width:560px){.nav .brand{display:none}}
+@media(max-width:560px){
+  .nav{left:14px;right:14px;transform:none;width:auto;max-width:none;padding:6px;gap:0}
+  .nav .brand{display:none}
+  .nav-links{width:100%;justify-content:space-between;gap:0}
+  .nav a.navlink{padding:9px 4px;font-size:.78rem}
+}
 
-/* ---------- boutons (bleu pétrole + ombre douce) ---------- */
+/* ---------- boutons ---------- */
 .neo{
   display:inline-flex;align-items:center;gap:9px;cursor:pointer;
   font-family:inherit;font-size:.92rem;font-weight:600;color:var(--ink);
@@ -142,25 +140,12 @@ section{padding:clamp(56px,10vh,110px) 0}
   transition:box-shadow .25s var(--spring),transform .25s var(--spring),background .25s ease,color .25s ease;
 }
 .neo:hover{transform:translateY(-2px);box-shadow:var(--soft-sh-h)}
-.neo:active{transform:translateY(0);box-shadow:0 4px 10px rgba(15,61,71,.14)}
-/* primaire : aplat bleu pétrole, texte clair */
-.neo.primary{background:var(--ink);color:#eaf4f6;border-color:transparent}
-.neo.primary:hover{background:#0b333c;color:#fff}
-/* ghost : contour pétrole */
+.neo:active{transform:translateY(0);box-shadow:0 4px 10px rgba(0,0,0,.14)}
+/* primaire : aplat noir, texte clair */
+.neo.primary{background:var(--ink);color:#ffffff;border-color:transparent}
+.neo.primary:hover{background:#333333;color:#fff}
 .neo.ghost{background:transparent;box-shadow:none;border:1px solid var(--glass-brd);color:var(--ink)}
 .neo.ghost:hover{background:var(--bg2);box-shadow:none}
-
-/* ---------- pastilles (compétences / offres) ---------- */
-.pills{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
-.pill{
-  padding:10px 18px;border-radius:999px;font-size:.88rem;font-weight:500;color:var(--ink);
-  background:var(--surface);border:1px solid var(--glass-brd);
-  box-shadow:var(--soft-sh);
-  transition:transform .25s var(--spring),color .25s ease,border-color .25s ease;
-}
-.pill:hover{transform:translateY(-3px);border-color:var(--accent)}
-.pill.soft{color:var(--muted);font-style:italic}
-.pill .tag{font-size:.72rem;color:var(--accent-ink);margin-right:6px;font-weight:600}
 
 /* offres : pastilles plus grandes, titre + une ligne */
 .offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:8px}
@@ -194,7 +179,7 @@ section{padding:clamp(56px,10vh,110px) 0}
   content:"";position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:var(--r);
   background:linear-gradient(160deg,rgba(255,255,255,.7),transparent 30%);
 }
-/* liseré ambré au survol */
+/* liseré au survol */
 .card::after{
   content:"";position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:var(--r);
   box-shadow:inset 0 0 0 1px transparent;transition:box-shadow .4s ease,opacity .4s ease;opacity:0;
@@ -204,25 +189,25 @@ section{padding:clamp(56px,10vh,110px) 0}
 .media{
   position:relative;width:100%;aspect-ratio:16/10;
   background:
-    radial-gradient(130% 90% at 18% 0%,rgba(245,158,123,.22),transparent 52%),
-    linear-gradient(135deg,#143b45,#0F3D47 72%);
+    radial-gradient(130% 90% at 18% 0%,rgba(0,0,0,.08),transparent 52%),
+    linear-gradient(135deg,#333333,#111111 72%);
 }
 .card.feature .media{aspect-ratio:21/9}
 .card.third .media{aspect-ratio:4/3}
 .media .ph{
   position:absolute;inset:0;display:flex;align-items:flex-end;padding:18px;
-  font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(234,244,246,.55);
+  font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55);
 }
 /* média image / vidéo réels */
 .media img,.media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.media.has-media{background:#0a1f24}   /* cadre sombre pétrole : objet/vidéo posé dessus */
-.media .glint{position:absolute;inset:0;pointer-events:none;background:radial-gradient(130% 90% at 18% 0%,rgba(245,158,123,.18),transparent 52%)}
+.media.has-media{background:#111111}
+.media .glint{position:absolute;inset:0;pointer-events:none;background:radial-gradient(130% 90% at 18% 0%,rgba(0,0,0,.08),transparent 52%)}
 .card-body{position:relative;z-index:2;padding:20px 22px 24px}
 .card-body h3{font-size:1.25rem;margin-bottom:6px}
 .card.feature .card-body h3{font-size:clamp(1.5rem,3.4vw,2.2rem)}
 .card-body .one{color:var(--muted);font-size:.92rem;max-width:52ch}
 .card-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
-.card-tags span{font-size:.72rem;padding:5px 11px;border-radius:999px;background:rgba(15,61,71,.05);border:1px solid var(--glass-brd);color:var(--muted)}
+.card-tags span{font-size:.72rem;padding:5px 11px;border-radius:999px;background:rgba(0,0,0,.05);border:1px solid var(--glass-brd);color:var(--muted)}
 .role{position:absolute;top:16px;left:16px;z-index:4;font-size:.72rem;font-weight:600;letter-spacing:.08em;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);border:1px solid var(--glass-brd);color:var(--accent-ink);backdrop-filter:blur(8px)}
 
 /* ---------- chiffres ---------- */
@@ -231,46 +216,15 @@ section{padding:clamp(56px,10vh,110px) 0}
 .stat b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:2.4rem;color:var(--glow);line-height:1}
 .stat span{font-size:.85rem;color:var(--muted);margin-top:8px;display:block}
 
-/* ---------- la toile : réseau autour de « Simuler & Virtualiser » ---------- */
-.toile{position:relative;width:100%;height:clamp(480px,66vw,680px);margin-top:10px}
-@media(max-width:600px){.toile{height:clamp(540px,150vw,640px)}}
-.toile svg{position:absolute;inset:0;overflow:visible;pointer-events:none}
-.toile .edge{stroke:var(--ink);stroke-opacity:.26;stroke-width:1;transition:stroke-opacity .35s ease,stroke .35s ease,stroke-width .35s ease}
-/* couche intérieure (cœur ↔ compétences) : fil en accent peach */
-.toile .edge.core-edge{stroke:var(--accent);stroke-opacity:.6;stroke-width:1.3}
-.toile.lit .edge{stroke-opacity:.12}
-.toile .edge.hot{stroke:var(--accent-ink);stroke-opacity:.95;stroke-width:1.8;filter:drop-shadow(0 0 4px var(--accent-soft))}
-.tnode{
-  position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;
-  text-align:center;border-radius:999px;user-select:none;white-space:nowrap;
-  transition:transform .35s var(--spring),opacity .35s ease,color .3s ease,box-shadow .35s ease,border-color .3s ease;
-  will-change:transform;
-}
-/* intensité couche par couche en pétrole : projet (pâle) → compétence (moyen) → cœur (peach) */
-.tnode.skill{padding:11px 16px;font-size:.82rem;font-weight:600;color:var(--ink);
-  background:color-mix(in srgb, var(--ink) 15%, var(--surface));
-  border:1px solid color-mix(in srgb, var(--ink) 25%, var(--glass-brd));
-  box-shadow:var(--soft-sh)}
-.tnode.project{padding:10px 15px;font-size:.8rem;font-weight:500;color:var(--ink);
-  background:color-mix(in srgb, var(--ink) 6%, var(--surface));
-  border:1px solid var(--glass-brd);box-shadow:var(--soft-sh);cursor:pointer}
-.tnode.core{
-  width:154px;height:154px;flex-direction:column;gap:3px;padding:12px;line-height:1.05;color:var(--ink);
-  font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:1.05rem;
-  background:radial-gradient(circle at 38% 32%,#ffc5ab,var(--accent));
-  box-shadow:0 0 48px -8px var(--accent-soft),0 12px 30px rgba(15,61,71,.18),inset 0 2px 7px rgba(255,255,255,.5);
-  animation:corepulse 5.5s ease-in-out infinite;cursor:default;
-}
-.tnode.core small{font-weight:700;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
-@keyframes corepulse{0%,100%{box-shadow:0 0 40px -10px var(--accent-soft),0 12px 30px rgba(15,61,71,.18),inset 0 2px 7px rgba(255,255,255,.5)}50%{box-shadow:0 0 64px -6px var(--accent-soft),0 12px 30px rgba(15,61,71,.18),inset 0 2px 7px rgba(255,255,255,.5)}}
-.toile.lit .tnode:not(.hot):not(.core){opacity:.3}
-.tnode.skill:hover,.tnode.hot.skill{color:var(--accent-ink);transform:translate(-50%,-50%) scale(1.08);box-shadow:var(--soft-sh-h)}
-.tnode.project:hover,.tnode.hot.project{color:var(--accent-ink);border-color:var(--accent);transform:translate(-50%,-50%) scale(1.08)}
-@media(max-width:720px){
-  .tnode.core{width:120px;height:120px;font-size:.84rem}
-  .tnode.skill{font-size:.72rem;padding:9px 12px}
-  .tnode.project{font-size:.7rem;padding:8px 11px}
-}
+/* ---------- compétences : cartes lisibles à toute largeur ---------- */
+.skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.skill-card{min-width:0;padding:22px;border:1px solid var(--glass-brd);border-radius:var(--r-sm);background:var(--surface)}
+.skill-card h3{font-size:1.05rem;margin-bottom:14px}
+.skill-tags{display:flex;flex-wrap:wrap;gap:8px}
+.skill-tags span{padding:7px 11px;border:1px solid var(--glass-brd);border-radius:999px;background:var(--bg2);font-size:.82rem;color:var(--muted)}
+.skill-tags span.in-progress{background:#fff;color:var(--ink)}
+@media(max-width:820px){.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.skill-grid{grid-template-columns:1fr}.skill-card{padding:18px}}
 
 /* ---------- ventures ---------- */
 .ventures{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
@@ -305,13 +259,13 @@ section{padding:clamp(56px,10vh,110px) 0}
 }
 
 /* ---------- panneau détail projet (opaque) ---------- */
-.overlay{position:fixed;inset:0;z-index:60;background:rgba(15,61,71,.28);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .35s ease}
+.overlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.28);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .35s ease}
 .overlay.open{opacity:1;pointer-events:auto}
 .panel{
   position:fixed;z-index:61;right:0;top:0;height:100%;width:min(640px,96vw);
   background:var(--paper);
   border-left:1px solid var(--glass-brd);
-  box-shadow:-30px 0 80px rgba(15,61,71,.22);
+  box-shadow:-30px 0 80px rgba(0,0,0,.22);
   transform:translateX(100%);transition:transform .45s var(--spring);
   padding:72px 32px 32px;overflow-y:auto;
 }
@@ -320,40 +274,22 @@ section{padding:clamp(56px,10vh,110px) 0}
 .panel .p-role{color:var(--glow);font-size:.82rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
 .panel .p-lines{margin-top:18px;color:var(--ink)}
 .panel .p-lines li{list-style:none;padding:9px 0;border-bottom:1px solid var(--glass-brd);color:var(--muted);font-size:.95rem}
-.panel .p-media{width:100%;aspect-ratio:16/10;border-radius:var(--r-sm);margin-bottom:12px;background-color:#0e2a31;background-image:linear-gradient(135deg,#143b45,#0F3D47 72%);background-size:contain;background-repeat:no-repeat;background-position:center}
+.panel .p-media{width:100%;aspect-ratio:16/10;border-radius:var(--r-sm);margin-bottom:12px;background-color:#111111;background-image:linear-gradient(135deg,#333333,#111111 72%);background-size:contain;background-repeat:no-repeat;background-position:center}
 .panel .p-thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
 .panel .p-thumbs:empty{display:none}
 .panel .p-thumbs button{width:66px;height:48px;padding:0;border-radius:10px;cursor:pointer;border:1px solid var(--glass-brd);background-size:cover;background-position:center;opacity:.65;transition:opacity .2s ease,border-color .2s ease,transform .2s var(--spring)}
 .panel .p-thumbs button:hover{opacity:1;transform:translateY(-2px)}
 .panel .p-thumbs button.active{opacity:1;border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
-/* ---- carte mentale radiale, interactive, dépliable ---- */
-.panel .p-mind{position:relative;width:100%;aspect-ratio:1/1;max-height:600px;margin:14px auto 2px}
+/* ---- détails de projets : accordéons simples et responsives ---- */
+.panel .p-mind{display:grid;gap:10px;margin:14px 0 2px}
 .panel .p-mind:empty{display:none}
-.p-mind svg.mm-links{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:0}
-.p-mind svg.mm-links line{stroke:var(--ink);stroke-opacity:.16;stroke-width:1.2;transition:stroke .3s ease,stroke-opacity .3s ease,stroke-width .3s ease}
-.p-mind svg.mm-links line.hot{stroke:var(--accent);stroke-opacity:.95;stroke-width:1.8}
-.p-mind .mm-node{position:absolute;transform:translate(-50%,-50%);transition:transform .4s var(--spring),opacity .3s ease,box-shadow .3s ease,background .3s ease,color .3s ease;z-index:1;will-change:transform}
-.p-mind .mm-core{width:126px;height:126px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px;cursor:pointer;padding:8px;
-  color:var(--ink);font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:1rem;line-height:1.04;
-  background:radial-gradient(circle at 36% 32%,#ffc5ab,var(--accent));box-shadow:0 0 42px -8px var(--accent-soft),0 10px 26px rgba(15,61,71,.2);animation:corepulse 5.5s ease-in-out infinite}
-.p-mind .mm-core small{font-family:'Inter',sans-serif;font-weight:700;font-size:.5rem;letter-spacing:.14em;text-transform:uppercase;opacity:.72}
-.p-mind .mm-cat{padding:9px 15px;border-radius:999px;font-size:.8rem;font-weight:700;color:#eaf4f6;background:var(--ink);cursor:pointer;white-space:nowrap;box-shadow:0 6px 16px rgba(15,61,71,.2)}
-.p-mind .mm-cat .chev{display:inline-block;margin-left:7px;opacity:.7;transition:transform .35s var(--spring)}
-.p-mind .mm-cat.on{background:var(--accent);color:#3a2405;box-shadow:0 0 0 2px var(--accent-soft),0 8px 20px rgba(15,61,71,.25)}
-.p-mind .mm-cat.on .chev{transform:rotate(90deg);opacity:1}
-.p-mind .mm-cat:hover{transform:translate(-50%,-50%) scale(1.06)}
-.p-mind.active .mm-cat:not(.on){opacity:.32}
-.p-mind .mm-leaf{padding:6px 9px;border-radius:12px;font-size:.7rem;line-height:1.18;text-align:center;color:var(--ink);white-space:normal;width:104px;
-  background:var(--surface);border:1px solid var(--glass-brd);box-shadow:var(--soft-sh);
-  opacity:0;pointer-events:none;transform:translate(-50%,-50%) scale(.55)}
-.p-mind .mm-leaf.show{opacity:1;pointer-events:auto;transform:translate(-50%,-50%) scale(1)}
-.p-mind .mm-hint{position:absolute;left:50%;bottom:4px;transform:translateX(-50%);font-size:.72rem;color:var(--muted);z-index:1;transition:opacity .3s ease}
-.p-mind.active .mm-hint{opacity:0}
-@media(max-width:520px){
-  .p-mind .mm-core{width:104px;height:104px;font-size:.84rem}
-  .p-mind .mm-cat{font-size:.72rem;padding:8px 12px}
-  .p-mind .mm-leaf{font-size:.66rem;width:92px}
-}
+.p-mind details{min-width:0;border:1px solid var(--glass-brd);border-radius:var(--r-sm);background:var(--surface);overflow:hidden}
+.p-mind summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;font-weight:600;cursor:pointer;list-style:none}
+.p-mind summary::-webkit-details-marker{display:none}
+.p-mind summary::after{content:"+";flex:none;color:var(--muted);font-size:1.25rem;line-height:1}
+.p-mind details[open] summary::after{content:"−"}
+.p-mind details ul{display:grid;gap:8px;padding:0 16px 16px;list-style:none}
+.p-mind details li{padding:10px 12px;border-radius:10px;background:var(--bg2);color:var(--muted);font-size:.92rem;overflow-wrap:anywhere}
 .panel .p-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 .panel-close{
   position:absolute;top:20px;right:20px;width:42px;height:42px;border-radius:50%;cursor:pointer;border:none;
@@ -366,6 +302,10 @@ section{padding:clamp(56px,10vh,110px) 0}
 .contact-box{text-align:center;padding:clamp(40px,8vw,80px) 0}
 .contact-box h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:16px}
 .contact-links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.social-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:24px}
+.social-grid .neo{justify-content:center}
+.social-more{text-align:center;color:var(--muted);font-size:.9rem;margin-top:20px}
+.social-more a{text-decoration:underline;text-underline-offset:3px}
 
 /* ---------- pied de page + lien discret de bascule ---------- */
 footer{position:relative;z-index:2;padding:40px 0;border-top:1px solid var(--glass-brd);text-align:center;color:var(--muted);font-size:.82rem}
@@ -431,9 +371,11 @@ footer .switch a:hover{color:var(--glow)}
       <div class="cta">
         <a class="neo primary" href="#ecole-contact">Me contacter</a>
         <a class="neo ghost" href="#ecole-projets">Voir les projets</a>
+        <a class="neo ghost" href="assets/cv-clement-agbalenyo-fr.pdf" download="CV-Clement-Agbalenyo-FR.pdf">CV français (PDF)</a>
+        <a class="neo ghost" href="assets/cv-clement-agbalenyo-en.pdf" download="CV-Clement-Agbalenyo-EN.pdf">CV English (PDF)</a>
       </div>
     </div>
-    <figure class="hero-portrait"><img src="assets/portrait-hero.jpg" alt="Portrait de Clément Agbalenyo" loading="lazy"></figure>
+    <figure class="hero-portrait"><img src="assets/photo-gray.jpg" alt="Portrait en noir et blanc de Clément Agbalenyo" loading="eager" fetchpriority="high"></figure>
   </section>
 
   <!-- projet phare -->
@@ -450,7 +392,7 @@ footer .switch a:hover{color:var(--glow)}
         <div class="card-body">
           <h3>APIS — robot autonome</h3>
           <p class="one">Robot Ø60 mm conçu en CAO paramétrique par code (CadQuery), vérifié en simulation : interférences, masse, centre de gravité, stabilité.</p>
-          <div class="card-tags"><span>CAO par code</span><span>Simulation</span><span>Électronique</span><span>IA de trajectoire</span><span>Rendu 3D</span></div>
+          <div class="card-tags"><span>CAO par code</span><span>Simulation</span><span>Électronique</span><span>Programmation embarquée</span><span>Rendu 3D</span></div>
         </div>
       </article>
     </div>
@@ -463,8 +405,8 @@ footer .switch a:hover{color:var(--glow)}
       <article class="card" data-project="bras">
         <span class="role">Chef de projet</span>
         <div class="media has-media"><img src="assets/proj-bras.jpg" alt="Bras robotique assemblé avec l'équipe" loading="lazy"><span class="glint"></span></div>
-        <div class="card-body"><h3>Bras robotique</h3><p class="one">Bras 5 DOF « NESSO » et son app de contrôle : joystick, commande vocale, mode auto par vision.</p>
-          <div class="card-tags"><span>Robotique</span><span>App Flutter</span><span>Vision / IA</span><span>Chef de projet</span></div></div>
+        <div class="card-body"><h3>Bras robotique</h3><p class="one">Bras 5 DOF « NESSO » et son application de contrôle : joystick, pilotage manuel et visualisation 3D.</p>
+          <div class="card-tags"><span>Robotique</span><span>App Flutter</span><span>Jumeau 3D</span><span>Chef de projet</span></div></div>
       </article>
       <article class="card" data-project="relaxvest">
         <div class="media has-media"><img src="assets/proj-relax.jpg" alt="Montage électronique du gilet RelaxVest (ESP32)" loading="lazy"><span class="glint"></span></div>
@@ -484,27 +426,53 @@ footer .switch a:hover{color:var(--glow)}
     </div>
   </section>
 
-  <!-- bilan de compétences : la toile -->
+  <!-- compétences -->
   <section class="wrap" id="ecole-bilan">
     <div class="sec-head">
-      <p class="eyebrow">Mon bilan de compétences</p>
-      <h2>Une toile autour de « Simuler &amp; Virtualiser »</h2>
-      <p>Chaque projet tire un fil vers les compétences qu'il met en jeu. Survolez un nœud, cliquez un projet.</p>
+      <p class="eyebrow">Compétences</p>
+      <h2>Mes domaines de compétences.</h2>
+      <p>Une vue synthétique de mes outils et domaines, organisée par spécialité.</p>
     </div>
-    <div class="toile" id="toile" aria-hidden="true"></div>
+    <div class="skill-grid">
+      <article class="skill-card">
+        <h3>Conception mécanique</h3>
+        <div class="skill-tags"><span>SolidWorks</span><span>Fusion 360</span><span class="in-progress">CATIA — en cours</span></div>
+      </article>
+      <article class="skill-card">
+        <h3>Simulation &amp; calcul</h3>
+        <div class="skill-tags"><span>Interférences</span><span>Masse &amp; centre de gravité</span><span class="in-progress">Abaqus · en cours</span><span class="in-progress">Ansys · en cours</span></div>
+      </article>
+      <article class="skill-card">
+        <h3>Mécatronique</h3>
+        <div class="skill-tags"><span>ESP32</span><span>Grafcet</span><span>Robotique</span><span>Électronique</span></div>
+      </article>
+      <article class="skill-card">
+        <h3>Programmation</h3>
+        <div class="skill-tags"><span>Python</span><span>CadQuery</span><span>Flutter</span><span>FastAPI</span></div>
+      </article>
+      <article class="skill-card">
+        <h3>Fabrication &amp; métrologie</h3>
+        <div class="skill-tags"><span>Usinage CNC</span><span>G-code</span><span>Métrologie</span></div>
+      </article>
+    </div>
   </section>
 
-  <!-- pastilles compétences -->
-  <section class="wrap">
-    <div class="sec-head"><p class="eyebrow">Compétences</p></div>
-    <div class="pills pills-grad">
-      <span class="pill">SolidWorks</span><span class="pill">Fusion 360</span><span class="pill">Python</span>
-      <span class="pill">ESP32</span><span class="pill">Grafcet</span><span class="pill">Métrologie</span>
-      <span class="pill soft"><span class="tag">En cours</span>Abaqus</span>
-      <span class="pill soft"><span class="tag">En cours</span>Ansys</span>
-      <span class="pill soft"><span class="tag">En cours</span>Catia</span>
-      <span class="pill soft"><span class="tag">En cours</span>CSWA</span>
+  <!-- réseaux et profils -->
+  <section class="wrap" id="ecole-liens">
+    <div class="sec-head">
+      <p class="eyebrow">Réseaux &amp; profils</p>
+      <h2>Retrouvez-moi en ligne.</h2>
+      <p>Étudiant en BUT 3 GMP (parcours SNRV), orienté simulation et mécatronique; fondateur de Rex Clemens.</p>
     </div>
+    <div class="social-grid">
+      <a class="neo" href="https://www.linkedin.com/in/cl%C3%A9ment-kokou-agbalenyo-123304342/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="neo" href="https://github.com/ashbornarise" target="_blank" rel="noopener noreferrer">GitHub — code &amp; projets</a>
+      <a class="neo" href="https://www.tiktok.com/@clemensagbal" target="_blank" rel="noopener noreferrer">TikTok — @clemensagbal</a>
+      <a class="neo" href="https://x.com/clemensagbal" target="_blank" rel="noopener noreferrer">X — @clemensagbal</a>
+      <a class="neo" href="https://www.instagram.com/clementagbalenyokoukou" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a class="neo" href="https://www.facebook.com/share/1CSEXbyAJ4/" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </div>
+    <p class="social-more">CV français et anglais disponibles plus haut · <a href="/links/">tous mes liens et réseaux</a></p>
   </section>
 
   <!-- contact -->
@@ -533,7 +501,7 @@ footer .switch a:hover{color:var(--glow)}
 
 <!-- pied de page -->
 <footer class="wrap" id="footer">
-  <div>© <span id="year"></span> Clément Agbalenyo · Portfolio</div>
+  <div>© <span id="year"></span> Clément Agbalenyo · Portfolio · <a href="/links/">Liens &amp; réseaux</a></div>
 </footer>
 
 <script>
@@ -551,7 +519,6 @@ const CONFIG = {
    ===================================================================== */
 const PROJECTS = {
   apis:{role:"Projet phare",title:"APIS — robot autonome",media:"assets/apis-hero.jpg",
-    mindTitle:"APIS",
     detail:{
       "Conception":["CAO paramétrique par code (CadQuery)","Cotes dans un dictionnaire — tout se régénère","Ø60 × 35 mm, 27 corps"],
       "Choix":["Voie 75 mm hors-tout","Roue 6,5 mm → 1 mm de jeu","Moteurs N20 (tiennent dans Ø56)"],
@@ -562,15 +529,13 @@ const PROJECTS = {
     "Vérification simulée : interférences, jeux, masse ≈ 86,5 g, centre de gravité, basculement.",
   ],links:[]},
   bras:{role:"Chef de projet",title:"Bras robotique « NESSO »",media:["assets/proj-bras.jpg","assets/proj-nesso-app1.jpg","assets/proj-nesso-app2.jpg","assets/proj-nesso-app3.jpg"],
-    mindTitle:"NESSO",
     detail:{
       "Architecture":["Arduino Mega — 7 servos + sécurité","ESP32 — WiFi + WebSocket","Serveur Python FastAPI","App Flutter + jumeau 3D"],
       "Choix":["Firmware unique (base fixe / mobile)","4× MG995 (force) + 3× MG90S","Protocole JSON ligne par ligne"],
-      "Intelligence":["Vision YOLOv8 (détection objet)","Commande vocale Whisper (FR)","Cinématique inverse (scipy)"],
       "Sécurité":["Priorité Python > App (verrou 5 s)","Watchdog matériel","Pick & place automatique"]
     },lines:[
     "Bras 5 DOF (base mobile ou fixe) avec caméra.",
-    "App Flutter de contrôle : joystick, commande vocale, mode auto par vision.",
+    "App Flutter de contrôle par joystick et interface de visualisation 3D.",
   ],links:[]},
   relaxvest:{role:"Mécatronique",title:"RelaxVest",media:["assets/proj-relax.jpg","assets/proj-relax-app.jpg","assets/proj-relax-app2.jpg","assets/proj-relax-app3.jpg"],
     detail:{
@@ -583,7 +548,6 @@ const PROJECTS = {
     "Carte ESP32 et application Flutter.",
   ],links:[]},
   cnc:{role:"Maintenance",title:"Remise en service d'un tour CNC",media:["assets/proj-cnc.jpg","assets/proj-cnc-sim.jpg"],
-    mindTitle:"Tour CNC",
     detail:{
       "Diagnostic":["Lecture des alarmes (ALM510, G18…)","Contrôle pupitre & axes","Mesure des pièces (métrologie)"],
       "Remise en état":["Réparation mécanique","Réparation électronique","Retour à la production"],
@@ -594,7 +558,6 @@ const PROJECTS = {
     "Réparation mécanique et électronique.",
   ],links:[]},
   esig:{role:"Développement web",title:"Application web de l'atelier ESIG",media:"assets/proj-esig.jpg",
-    mindTitle:"ESIG Atelier",
     detail:{
       "But":["Gérer l'atelier universitaire","TP, machines, inventaire"],
       "Conception":["Application web","Authentification + mode visiteur","Base de données"],
@@ -634,7 +597,7 @@ const PROJECTS = {
 /* =====================================================================
    PAGE UNIQUE — liens de nav + mise en place
    ===================================================================== */
-const NAV_LINKS = [["Projets","#ecole-projets"],["Compétences","#ecole-bilan"],["Contact","#ecole-contact"]];
+const NAV_LINKS = [["Projets","#ecole-projets"],["Compétences","#ecole-bilan"],["Réseaux","#ecole-liens"],["Contact","#ecole-contact"]];
 function setup(){
   const links=document.getElementById("navLinks");
   links.innerHTML="";
@@ -646,7 +609,6 @@ function setup(){
   observeCards();
   markActiveNav();
   initLazyVideos();
-  requestAnimationFrame(()=>requestAnimationFrame(layoutToile));
 }
 
 /* =====================================================================
@@ -734,7 +696,7 @@ function openPanel(key){
   // explication : carte mentale si p.detail, sinon liste simple
   const ul=document.getElementById("p-lines");
   const mindBox=document.getElementById("p-mind");
-  if(p.detail){ ul.innerHTML=""; buildMind(mindBox, p.detail, p.mindTitle||p.title); }
+  if(p.detail){ ul.innerHTML=""; buildMind(mindBox, p.detail); }
   else {
     mindBox.innerHTML=""; ul.innerHTML="";
     (p.lines||[]).slice(0,5).forEach(l=>{const li=document.createElement("li");li.textContent=l;ul.appendChild(li);});
@@ -742,91 +704,25 @@ function openPanel(key){
   const lk=document.getElementById("p-links"); lk.innerHTML="";
   (p.links||[]).forEach(([label,href])=>{ if(!href)return; const a=document.createElement("a");a.className="neo";a.href=href;a.target="_blank";a.rel="noopener";a.textContent=label;lk.appendChild(a);});
   overlay.classList.add("open"); panel.classList.add("open");
-  if(p.detail) requestAnimationFrame(()=>requestAnimationFrame(layoutMind));
   document.getElementById("panelClose").focus();
 }
-/* ---- carte mentale RADIALE, interactive, dépliable ---- */
-let mindBoxRef=null;
-function buildMind(box, detail, title){
-  mindBoxRef=box; box.innerHTML="";
-  const svgNS="http://www.w3.org/2000/svg";
-  const svg=document.createElementNS(svgNS,"svg"); svg.setAttribute("class","mm-links"); box.appendChild(svg); box._svg=svg;
-  // cœur
-  const core=document.createElement("div"); core.className="mm-node mm-core";
-  core.innerHTML='<small>Comment c\'est conçu</small>'+(title||"Projet"); box.appendChild(core); box._core=core;
-  // branches (catégories) + feuilles (max 3 pour la lisibilité)
-  box._cats=[];
-  Object.keys(detail).forEach((cat,ci)=>{
-    const c=document.createElement("div"); c.className="mm-node mm-cat";
-    c.innerHTML=cat+'<span class="chev">›</span>'; box.appendChild(c);
-    const leaves=(detail[cat]||[]).slice(0,3).map(txt=>{
-      const lf=document.createElement("div"); lf.className="mm-node mm-leaf"; lf.textContent=txt; box.appendChild(lf); return lf;
+function buildMind(box, detail){
+  box.replaceChildren();
+  Object.entries(detail).forEach(([category, items], index)=>{
+    const group=document.createElement("details");
+    if(index===0) group.open=true;
+    const heading=document.createElement("summary");
+    heading.textContent=category;
+    const list=document.createElement("ul");
+    items.forEach(text=>{
+      const item=document.createElement("li");
+      item.textContent=text;
+      list.appendChild(item);
     });
-    const entry={el:c, leaves, idx:ci};
-    c.addEventListener("click",(e)=>{ e.stopPropagation(); toggleBranch(ci); });
-    box._cats.push(entry);
-  });
-  core.addEventListener("click",()=>collapseMind());
-  const hint=document.createElement("div"); hint.className="mm-hint"; hint.textContent="Touchez une branche pour la déplier"; box.appendChild(hint);
-  box._active=-1;
-}
-function place(el,x,y){ el.style.left=x+"px"; el.style.top=y+"px"; el._x=x; el._y=y; }
-function layoutMind(){
-  const box=mindBoxRef; if(!box||!box._svg||!box.isConnected) return;
-  const R=box.getBoundingClientRect(); const W=R.width, H=R.height; if(!W) return;
-  const svg=box._svg; svg.setAttribute("width",W); svg.setAttribute("height",H); svg.setAttribute("viewBox","0 0 "+W+" "+H);
-  const size=Math.min(W,H), cx=W/2, cy=H/2, narrow=W<520;
-  place(box._core,cx,cy);
-  const n=box._cats.length;
-  const catR=size*(narrow?0.26:0.23);
-  const leafR=size*(narrow?0.36:0.35);
-  const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v));
-  box._cats.forEach((b,i)=>{
-    const a=-Math.PI/2 + i*2*Math.PI/n;
-    b.angle=a;
-    place(b.el, cx+catR*Math.cos(a), cy+catR*Math.sin(a));
-    const k=b.leaves.length;
-    const spread=(Math.min(104, 36*k))*Math.PI/180;
-    b.leaves.forEach((lf,j)=>{
-      const off = k>1 ? (-spread/2 + j*spread/(k-1)) : 0;
-      // feuille proche de l'axe de la branche = poussée plus loin (évite le chevauchement)
-      const stag = 1 + 0.18*(1 - Math.min(1, Math.abs(off)/((spread/2)||1)));
-      const la=a+off, r=leafR*stag;
-      place(lf, clamp(cx+r*Math.cos(la), 56, W-56), clamp(cy+r*Math.sin(la), 40, H-40));
-    });
-  });
-  drawMindLinks();
-}
-function nodeCenter(el){ return {x:el._x, y:el._y}; }
-function drawMindLinks(){
-  const box=mindBoxRef; if(!box) return; const svg=box._svg;
-  while(svg.firstChild) svg.removeChild(svg.firstChild);
-  const mk=(A,B,hot)=>{ const l=document.createElementNS("http://www.w3.org/2000/svg","line");
-    l.setAttribute("x1",A.x);l.setAttribute("y1",A.y);l.setAttribute("x2",B.x);l.setAttribute("y2",B.y); if(hot)l.setAttribute("class","hot"); svg.appendChild(l); };
-  const core=nodeCenter(box._core);
-  box._cats.forEach(b=>{
-    const on=b.el.classList.contains("on");
-    mk(core, nodeCenter(b.el), on);
-    if(on) b.leaves.forEach(lf=>mk(nodeCenter(b.el), nodeCenter(lf), true));
+    group.append(heading,list);
+    box.appendChild(group);
   });
 }
-function toggleBranch(i){
-  const box=mindBoxRef; if(!box) return;
-  if(box._active===i){ collapseMind(); return; }
-  box._active=i; box.classList.add("active");
-  box._cats.forEach((b,bi)=>{
-    const on=bi===i; b.el.classList.toggle("on",on);
-    b.leaves.forEach(lf=>lf.classList.toggle("show",on));
-  });
-  drawMindLinks();
-}
-function collapseMind(){
-  const box=mindBoxRef; if(!box) return;
-  box._active=-1; box.classList.remove("active");
-  box._cats.forEach(b=>{ b.el.classList.remove("on"); b.leaves.forEach(lf=>lf.classList.remove("show")); });
-  drawMindLinks();
-}
-window.addEventListener("resize",()=>{ if(panel.classList.contains("open")) requestAnimationFrame(layoutMind); },{passive:true});
 function closePanel(){
   overlay.classList.remove("open"); panel.classList.remove("open");
   if(lastFocus) lastFocus.focus();
@@ -881,150 +777,9 @@ function initLazyVideos(){
   }
 }
 
-/* =====================================================================
-   LA TOILE — réseau « Simuler & Virtualiser »
-   Cœur ambre central ; compétences en anneau intérieur ;
-   projets en anneau extérieur, reliés aux compétences qu'ils mobilisent.
-   ===================================================================== */
-const TOILE={
-  skills:[
-    {id:"cao",   label:"CAO",           short:"CAO"},
-    {id:"sim",   label:"Simulation",    short:"Simu"},
-    {id:"elec",  label:"Électronique",  short:"Élec"},
-    {id:"prog",  label:"Programmation", short:"Code"},
-    {id:"metro", label:"Métrologie",    short:"Métro"},
-    {id:"fab",   label:"Usinage",       short:"Usinage"},
-  ],
-  projects:[
-    {id:"apis",      label:"APIS",          short:"APIS",     links:["cao","sim","elec","prog","fab"]},
-    {id:"bras",      label:"Bras robotique",short:"Bras",     links:["cao","fab","prog"]},
-    {id:"relaxvest", label:"RelaxVest",     short:"RelaxVest",links:["elec","prog"]},
-    {id:"cnc",       label:"Tour CNC",      short:"CNC",      links:["fab","metro"]},
-    {id:"esig",      label:"App ESIG",      short:"ESIG",     links:["prog"]},
-  ],
-};
-let toileBuilt=false;
-const Tnode={};   // id -> element
-const Tadj={};    // id -> {edges:[lineEl], nodes:Set}
-function addAdj(id){ if(!Tadj[id]) Tadj[id]={edges:[],nodes:new Set()}; return Tadj[id]; }
-
-function buildToile(){
-  const box=document.getElementById("toile"); if(!box||toileBuilt) return;
-  const svgNS="http://www.w3.org/2000/svg";
-  const svg=document.createElementNS(svgNS,"svg"); svg.setAttribute("class","toile-svg");
-  box.appendChild(svg);
-
-  // cœur
-  const core=document.createElement("div");
-  core.className="tnode core"; core.dataset.id="core";
-  core.innerHTML='<small>Compétence</small>Simuler &amp;<br>Virtualiser';
-  box.appendChild(core); Tnode.core=core; addAdj("core");
-
-  // nœuds compétences + projets
-  [...TOILE.skills,...TOILE.projects].forEach(n=>{
-    const el=document.createElement("div");
-    const isProj=TOILE.projects.includes(n);
-    el.className="tnode "+(isProj?"project":"skill");
-    el.dataset.id=n.id; el.innerHTML='<span class="lbl">'+n.label+'</span>';
-    if(isProj){ el.dataset.project=n.id; }
-    box.appendChild(el); Tnode[n.id]=el; addAdj(n.id);
-  });
-
-  // arêtes : cœur -> chaque compétence (couche intérieure, plus chaude)
-  TOILE.skills.forEach(s=>makeEdge("core",s.id,"core-edge"));
-  // arêtes : projet -> compétences mobilisées
-  TOILE.projects.forEach(p=>p.links.forEach(s=>makeEdge(p.id,s)));
-
-  function makeEdge(a,b,cls){
-    const l=document.createElementNS(svgNS,"line");
-    l.setAttribute("class","edge"+(cls?" "+cls:"")); l.dataset.a=a; l.dataset.b=b;
-    svg.appendChild(l);
-    addAdj(a).edges.push(l); addAdj(b).edges.push(l);
-    Tadj[a].nodes.add(b); Tadj[b].nodes.add(a);
-  }
-  box._svg=svg;
-
-  // interactions : survol par nœud (pas de scintillement), clic = projet
-  Object.values(Tnode).forEach(el=>{
-    el.addEventListener("mouseenter",()=>lightUp(el.dataset.id));
-    el.addEventListener("mouseleave",lightDown);
-  });
-  box.addEventListener("click",e=>{ const t=e.target.closest(".tnode.project"); if(t) openPanel(t.dataset.project); });
-
-  toileBuilt=true;
-}
-
-function lightUp(id){
-  const box=document.getElementById("toile"); box.classList.add("lit");
-  if(id==="core"){ // le cœur illumine toute la toile
-    box.querySelectorAll(".edge").forEach(l=>l.classList.add("hot"));
-    box.querySelectorAll(".tnode").forEach(n=>n.classList.add("hot"));
-    return;
-  }
-  const adj=Tadj[id]; if(!adj) return;
-  adj.edges.forEach(l=>l.classList.add("hot"));
-  Tnode[id].classList.add("hot");
-  adj.nodes.forEach(n=>Tnode[n] && Tnode[n].classList.add("hot"));
-}
-function lightDown(){
-  const box=document.getElementById("toile"); box.classList.remove("lit");
-  box.querySelectorAll(".hot").forEach(el=>el.classList.remove("hot"));
-}
-
-function layoutToile(){
-  const box=document.getElementById("toile"); if(!box||!toileBuilt) return;
-  const w=box.clientWidth, h=box.clientHeight; if(!w||!h) return;
-  const svg=box._svg; svg.setAttribute("width",w); svg.setAttribute("height",h);
-  svg.setAttribute("viewBox","0 0 "+w+" "+h);
-  const cx=w/2, cy=h/2;
-  place(Tnode.core,cx,cy);
-  const nS=TOILE.skills.length, nP=TOILE.projects.length;
-  // écran étroit : libellés courts, horizontale resserrée, verticale étirée
-  const narrow=w<600;
-  const rxS=w*(narrow?0.19:0.27), ryS=h*(narrow?0.27:0.27);
-  const rxP=w*(narrow?0.38:0.42), ryP=h*(narrow?0.45:0.43);
-  [...TOILE.skills,...TOILE.projects].forEach(n=>{
-    const lbl=Tnode[n.id] && Tnode[n.id].querySelector(".lbl");
-    if(lbl) lbl.textContent = narrow ? (n.short||n.label) : n.label;
-  });
-  TOILE.skills.forEach((s,i)=>{ const a=-Math.PI/2 + i*2*Math.PI/nS;
-    place(Tnode[s.id], cx+rxS*Math.cos(a), cy+ryS*Math.sin(a)); });
-  TOILE.projects.forEach((p,i)=>{ const a=-Math.PI/2 + Math.PI/nP + i*2*Math.PI/nP;
-    place(Tnode[p.id], cx+rxP*Math.cos(a), cy+ryP*Math.sin(a)); });
-  // positionner les arêtes depuis le centre des nœuds
-  svg.querySelectorAll(".edge").forEach(l=>{
-    const A=pos(Tnode[l.dataset.a]), B=pos(Tnode[l.dataset.b]);
-    l.setAttribute("x1",A.x); l.setAttribute("y1",A.y);
-    l.setAttribute("x2",B.x); l.setAttribute("y2",B.y);
-  });
-  function place(el,x,y){ el.style.left=x+"px"; el.style.top=y+"px"; el._x=x; el._y=y; }
-  function pos(el){ return {x:el._x, y:el._y}; }
-}
-let toileRaf;
-window.addEventListener("resize",()=>{ cancelAnimationFrame(toileRaf); toileRaf=requestAnimationFrame(layoutToile); },{passive:true});
-
-/* =====================================================================
-   DÉGRADÉ DES PASTILLES — l'ambre s'intensifie pastille par pastille
-   ===================================================================== */
-function gradePills(){
-  const sets=document.querySelectorAll(".pills-grad");
-  sets.forEach(set=>{
-    const pills=[...set.querySelectorAll(".pill")];
-    const n=pills.length||1;
-    pills.forEach((p,i)=>{
-      const pct=6 + Math.round(i*(34/Math.max(1,n-1)));   // 6 % → 40 %
-      p.style.background=`color-mix(in srgb, var(--glow-bright) ${pct}%, var(--bg2))`;
-      p.style.borderColor=`color-mix(in srgb, var(--glow-bright) ${pct+10}%, var(--glass-brd))`;
-      p.style.border="1px solid "+p.style.borderColor;
-    });
-  });
-}
-
 /* init */
 document.getElementById("year").textContent=new Date().getFullYear();
 buildContacts();
-buildToile();
-gradePills();
 setup();
 onScroll();
 </script>
