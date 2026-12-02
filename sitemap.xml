@@ -66,6 +66,78 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://clementagbalenyokokou.fr/projets/apis/</loc>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/apis-hero.jpg</image:loc>
+      <image:caption>Robot autonome APIS conçu en CAO paramétrique</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/apis-poster.jpg</image:loc>
+      <image:caption>Présentation visuelle du projet APIS</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://clementagbalenyokokou.fr/projets/bras-robotique/</loc>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/proj-bras.jpg</image:loc>
+      <image:caption>Bras robotique NESSO</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/proj-nesso-app1.jpg</image:loc>
+      <image:caption>Application mobile de commande du bras robotique</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/proj-nesso-app2.jpg</image:loc>
+      <image:caption>Interface de visualisation du projet NESSO</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/proj-nesso-app3.jpg</image:loc>
+      <image:caption>Écran de l'application NESSO</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://clementagbalenyokokou.fr/projets/relaxvest/</loc>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/proj-relax.jpg</image:loc>
+      <image:caption>Gilet de relaxation connecté RelaxVest</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/proj-relax-app.jpg</image:loc>
+      <image:caption>Application mobile du projet RelaxVest</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/proj-relax-app2.jpg</image:loc>
+      <image:caption>Réglages de séance dans RelaxVest</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/proj-relax-app3.jpg</image:loc>
+      <image:caption>Interface de commande des zones de vibration</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://clementagbalenyokokou.fr/projets/tour-cnc/</loc>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/proj-cnc.jpg</image:loc>
+      <image:caption>Tour CNC concerné par l'intervention de maintenance</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/proj-cnc-sim.jpg</image:loc>
+      <image:caption>Simulateur GSK980TB3 pour la vérification des programmes CNC</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://clementagbalenyokokou.fr/projets/esig-atelier/</loc>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://clementagbalenyokokou.fr/assets/proj-esig.jpg</image:loc>
+      <image:caption>Application web de gestion de l'atelier ESIG</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://clementagbalenyokokou.fr/assets/cv-clement-agbalenyo-fr.pdf</loc>
     <priority>0.7</priority>
   </url>

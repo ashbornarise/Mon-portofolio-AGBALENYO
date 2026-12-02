@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NESSO — bras robotique connecté | Clément Agbalenyo</title>
+  <meta name="description" content="Architecture du bras robotique NESSO : commande embarquée, liaison Wi-Fi, serveur FastAPI, application Flutter et jumeau 3D.">
+  <link rel="canonical" href="https://clementagbalenyokokou.fr/projets/bras-robotique/">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/project.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="NESSO — bras robotique connecté">
+  <meta property="og:description" content="Un bras à 5 degrés de liberté piloté par une architecture connectée et une application dédiée.">
+  <meta property="og:url" content="https://clementagbalenyokokou.fr/projets/bras-robotique/">
+  <meta property="og:image" content="https://clementagbalenyokokou.fr/assets/proj-bras.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"CreativeWork","name":"NESSO — bras robotique connecté","description":"Bras robotique à 5 degrés de liberté avec commande embarquée, serveur et application Flutter.","url":"https://clementagbalenyokokou.fr/projets/bras-robotique/","image":"https://clementagbalenyokokou.fr/assets/proj-bras.jpg"}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Clément Agbalenyo</a>
+    <nav class="header-links" aria-label="Navigation principale">
+      <a href="/#ecole-projets">Projets</a>
+      <a href="/#ecole-contact">Contact</a>
+    </nav>
+  </header>
+  <main class="project-main">
+    <p class="breadcrumb"><a href="/#ecole-projets">Portfolio</a> / Bras robotique NESSO</p>
+    <article>
+      <div class="project-hero">
+        <div>
+          <p class="eyebrow">Robotique · Systèmes embarqués</p>
+          <h1>NESSO, bras robotique connecté</h1>
+          <p class="lead">Un bras robotique à 5 degrés de liberté, commandable depuis une application et accompagné d'un jumeau 3D pour visualiser ses mouvements.</p>
+        </div>
+        <figure class="project-cover">
+          <img src="/assets/proj-bras.jpg" alt="Bras robotique NESSO avec son système de commande" fetchpriority="high">
+        </figure>
+      </div>
+
+      <dl class="project-facts">
+        <div class="fact"><dt>Mobilité</dt><dd>5 degrés de liberté</dd></div>
+        <div class="fact"><dt>Commande embarquée</dt><dd>Arduino Mega · ESP32</dd></div>
+        <div class="fact"><dt>Serveur</dt><dd>Python · FastAPI</dd></div>
+        <div class="fact"><dt>Interface</dt><dd>Flutter · jumeau 3D</dd></div>
+      </dl>
+
+      <div class="project-content">
+        <div>
+          <section>
+            <h2>Le projet</h2>
+            <p>NESSO associe un bras à cinq degrés de liberté, une caméra et deux configurations de base, fixe ou mobile. Le système est pensé comme un ensemble cohérent entre mécanique, commande et interface utilisateur.</p>
+          </section>
+          <section>
+            <h2>Architecture</h2>
+            <ul>
+              <li>L'Arduino Mega pilote les servomoteurs et les fonctions de sécurité.</li>
+              <li>L'ESP32 assure la communication Wi-Fi en WebSocket.</li>
+              <li>Un serveur Python avec FastAPI relaie les commandes.</li>
+              <li>L'application Flutter propose un joystick et une visualisation 3D.</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Commande et sécurité</h2>
+            <p>Les échanges utilisent un protocole JSON. Une priorité de commande empêche les conflits entre l'application et le serveur, avec un verrou de cinq secondes. Un watchdog matériel complète le dispositif. Le bras peut réaliser des mouvements de prise et de dépose.</p>
+          </section>
+        </div>
+        <aside>
+          <h2>Galerie</h2>
+          <div class="project-gallery">
+            <figure><img src="/assets/proj-nesso-app1.jpg" alt="Écran de commande de l'application NESSO" loading="lazy"><figcaption>Commande de l'application</figcaption></figure>
+            <figure><img src="/assets/proj-nesso-app2.jpg" alt="Interface de visualisation du bras robotique" loading="lazy"><figcaption>Visualisation du robot</figcaption></figure>
+            <figure><img src="/assets/proj-nesso-app3.jpg" alt="Écran complémentaire de l'application NESSO" loading="lazy"><figcaption>Interface mobile</figcaption></figure>
+          </div>
+        </aside>
+      </div>
+      <nav class="next-steps" aria-label="Liens du projet">
+        <a class="button-link primary" href="/#ecole-projets">Retour aux projets</a>
+        <a class="button-link" href="/projets/relaxvest/">Projet suivant : RelaxVest</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">© Clément Agbalenyo · <a href="/links/">Liens &amp; réseaux</a></footer>
+</body>
+</html>

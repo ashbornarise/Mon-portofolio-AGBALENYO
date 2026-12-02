@@ -162,7 +162,7 @@ section{padding:clamp(56px,10vh,110px) 0}
 /* ---------- grille projets : grandes cartes glass ---------- */
 .grid{display:grid;gap:22px;grid-template-columns:repeat(12,1fr)}
 .card{
-  grid-column:span 6;position:relative;border-radius:var(--r);overflow:hidden;cursor:pointer;
+  display:block;grid-column:span 6;position:relative;border-radius:var(--r);overflow:hidden;cursor:pointer;
   background:var(--paper);
   border:1px solid var(--glass-brd);
   box-shadow:var(--soft-sh);
@@ -185,6 +185,7 @@ section{padding:clamp(56px,10vh,110px) 0}
   box-shadow:inset 0 0 0 1px transparent;transition:box-shadow .4s ease,opacity .4s ease;opacity:0;
 }
 .card:hover{transform:translateY(-6px);box-shadow:var(--soft-sh-h)}
+.card:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 .card:hover::after{opacity:1;box-shadow:inset 0 0 0 1px var(--glow-bright),0 0 30px -8px var(--glow-soft)}
 .media{
   position:relative;width:100%;aspect-ratio:16/10;
@@ -208,6 +209,7 @@ section{padding:clamp(56px,10vh,110px) 0}
 .card-body .one{color:var(--muted);font-size:.92rem;max-width:52ch}
 .card-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
 .card-tags span{font-size:.72rem;padding:5px 11px;border-radius:999px;background:rgba(0,0,0,.05);border:1px solid var(--glass-brd);color:var(--muted)}
+.card-cta{display:inline-block;margin-top:16px;font-size:.86rem;font-weight:600;text-decoration:underline;text-underline-offset:4px}
 .role{position:absolute;top:16px;left:16px;z-index:4;font-size:.72rem;font-weight:600;letter-spacing:.08em;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);border:1px solid var(--glass-brd);color:var(--accent-ink);backdrop-filter:blur(8px)}
 
 /* ---------- chiffres ---------- */
@@ -258,46 +260,6 @@ section{padding:clamp(56px,10vh,110px) 0}
   .hero-portrait img{aspect-ratio:1/1}
 }
 
-/* ---------- panneau détail projet (opaque) ---------- */
-.overlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.28);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .35s ease}
-.overlay.open{opacity:1;pointer-events:auto}
-.panel{
-  position:fixed;z-index:61;right:0;top:0;height:100%;width:min(640px,96vw);
-  background:var(--paper);
-  border-left:1px solid var(--glass-brd);
-  box-shadow:-30px 0 80px rgba(0,0,0,.22);
-  transform:translateX(100%);transition:transform .45s var(--spring);
-  padding:72px 32px 32px;overflow-y:auto;
-}
-.panel.open{transform:translateX(0)}
-.panel h2{font-size:1.9rem;margin-bottom:6px}
-.panel .p-role{color:var(--glow);font-size:.82rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
-.panel .p-lines{margin-top:18px;color:var(--ink)}
-.panel .p-lines li{list-style:none;padding:9px 0;border-bottom:1px solid var(--glass-brd);color:var(--muted);font-size:.95rem}
-.panel .p-media{width:100%;aspect-ratio:16/10;border-radius:var(--r-sm);margin-bottom:12px;background-color:#111111;background-image:linear-gradient(135deg,#333333,#111111 72%);background-size:contain;background-repeat:no-repeat;background-position:center}
-.panel .p-thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
-.panel .p-thumbs:empty{display:none}
-.panel .p-thumbs button{width:66px;height:48px;padding:0;border-radius:10px;cursor:pointer;border:1px solid var(--glass-brd);background-size:cover;background-position:center;opacity:.65;transition:opacity .2s ease,border-color .2s ease,transform .2s var(--spring)}
-.panel .p-thumbs button:hover{opacity:1;transform:translateY(-2px)}
-.panel .p-thumbs button.active{opacity:1;border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
-/* ---- détails de projets : accordéons simples et responsives ---- */
-.panel .p-mind{display:grid;gap:10px;margin:14px 0 2px}
-.panel .p-mind:empty{display:none}
-.p-mind details{min-width:0;border:1px solid var(--glass-brd);border-radius:var(--r-sm);background:var(--surface);overflow:hidden}
-.p-mind summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;font-weight:600;cursor:pointer;list-style:none}
-.p-mind summary::-webkit-details-marker{display:none}
-.p-mind summary::after{content:"+";flex:none;color:var(--muted);font-size:1.25rem;line-height:1}
-.p-mind details[open] summary::after{content:"−"}
-.p-mind details ul{display:grid;gap:8px;padding:0 16px 16px;list-style:none}
-.p-mind details li{padding:10px 12px;border-radius:10px;background:var(--bg2);color:var(--muted);font-size:.92rem;overflow-wrap:anywhere}
-.panel .p-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.panel-close{
-  position:absolute;top:20px;right:20px;width:42px;height:42px;border-radius:50%;cursor:pointer;border:none;
-  background:var(--bg2);color:var(--ink);font-size:1.1rem;
-  box-shadow:-3px -3px 8px var(--neo-light),4px 4px 10px var(--neo-dark);transition:transform .25s var(--spring),color .25s ease;
-}
-.panel-close:hover{color:var(--glow);transform:rotate(90deg)}
-
 /* ---------- contact ---------- */
 .contact-box{text-align:center;padding:clamp(40px,8vw,80px) 0}
 .contact-box h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:16px}
@@ -343,7 +305,6 @@ footer .switch a:hover{color:var(--glow)}
 
 @media(max-width:820px){
   .card,.card.third{grid-column:span 12}
-  .panel{width:100vw;border-left:none}
 }
 
 /* ---------- accessibilité : mouvement réduit ---------- */
@@ -382,7 +343,7 @@ footer .switch a:hover{color:var(--glow)}
   <section class="wrap" id="ecole-projets">
     <div class="sec-head"><p class="eyebrow">Projet phare</p></div>
     <div class="grid">
-      <article class="card feature" data-project="apis">
+      <a class="card feature" href="/projets/apis/" aria-label="Découvrir le projet APIS">
         <span class="role">Projet phare</span>
         <div class="media has-media">
           <video class="lazy-video" muted loop playsinline preload="none"
@@ -393,8 +354,9 @@ footer .switch a:hover{color:var(--glow)}
           <h3>APIS — robot autonome</h3>
           <p class="one">Robot Ø60 mm conçu en CAO paramétrique par code (CadQuery), vérifié en simulation : interférences, masse, centre de gravité, stabilité.</p>
           <div class="card-tags"><span>CAO par code</span><span>Simulation</span><span>Électronique</span><span>Programmation embarquée</span><span>Rendu 3D</span></div>
+          <span class="card-cta">Voir l’étude du projet</span>
         </div>
-      </article>
+      </a>
     </div>
   </section>
 
@@ -402,27 +364,27 @@ footer .switch a:hover{color:var(--glow)}
   <section class="wrap">
     <div class="sec-head"><p class="eyebrow">Autres projets</p></div>
     <div class="grid">
-      <article class="card" data-project="bras">
+      <a class="card" href="/projets/bras-robotique/" aria-label="Découvrir le projet du bras robotique NESSO">
         <span class="role">Chef de projet</span>
         <div class="media has-media"><img src="assets/proj-bras.jpg" alt="Bras robotique assemblé avec l'équipe" loading="lazy"><span class="glint"></span></div>
         <div class="card-body"><h3>Bras robotique</h3><p class="one">Bras 5 DOF « NESSO » et son application de contrôle : joystick, pilotage manuel et visualisation 3D.</p>
-          <div class="card-tags"><span>Robotique</span><span>App Flutter</span><span>Jumeau 3D</span><span>Chef de projet</span></div></div>
-      </article>
-      <article class="card" data-project="relaxvest">
+          <div class="card-tags"><span>Robotique</span><span>App Flutter</span><span>Jumeau 3D</span><span>Chef de projet</span></div><span class="card-cta">Voir l’étude du projet</span></div>
+      </a>
+      <a class="card" href="/projets/relaxvest/" aria-label="Découvrir le projet RelaxVest">
         <div class="media has-media"><img src="assets/proj-relax.jpg" alt="Montage électronique du gilet RelaxVest (ESP32)" loading="lazy"><span class="glint"></span></div>
         <div class="card-body"><h3>RelaxVest</h3><p class="one">Gilet de relaxation : 12 moteurs pilotés, ESP32 et app Flutter.</p>
-          <div class="card-tags"><span>ESP32</span><span>Flutter</span><span>12 moteurs</span></div></div>
-      </article>
-      <article class="card" data-project="cnc">
+          <div class="card-tags"><span>ESP32</span><span>Flutter</span><span>12 moteurs</span></div><span class="card-cta">Voir l’étude du projet</span></div>
+      </a>
+      <a class="card" href="/projets/tour-cnc/" aria-label="Découvrir la remise en service du tour CNC">
         <div class="media has-media"><img src="assets/proj-cnc.jpg" alt="Intervention sur un tour CNC avec l'équipe" loading="lazy"><span class="glint"></span></div>
         <div class="card-body"><h3>Remise en service d'un tour CNC</h3><p class="one">Diagnostic, réparation et retour à la production.</p>
-          <div class="card-tags"><span>CNC</span><span>Maintenance</span></div></div>
-      </article>
-      <article class="card" data-project="esig">
+          <div class="card-tags"><span>CNC</span><span>Maintenance</span></div><span class="card-cta">Voir l’étude du projet</span></div>
+      </a>
+      <a class="card" href="/projets/esig-atelier/" aria-label="Découvrir l'application web de l'atelier ESIG">
         <div class="media has-media"><img src="assets/proj-esig.jpg" alt="Capture de l'application ESIG Atelier" loading="lazy"><span class="glint"></span></div>
         <div class="card-body"><h3>Application web de l'atelier ESIG</h3><p class="one">Outil numérique pour l'atelier.</p>
-          <div class="card-tags"><span>Web</span><span>Atelier</span></div></div>
-      </article>
+          <div class="card-tags"><span>Web</span><span>Atelier</span></div><span class="card-cta">Voir l’étude du projet</span></div>
+      </a>
     </div>
   </section>
 
@@ -486,19 +448,6 @@ footer .switch a:hover{color:var(--glow)}
   </section>
 </main>
 
-<!-- panneau détail projet -->
-<div class="overlay" id="overlay"></div>
-<aside class="panel" id="panel" role="dialog" aria-modal="true" aria-label="Détail du projet">
-  <button class="panel-close" id="panelClose" aria-label="Fermer (Échap)">✕</button>
-  <p class="p-role" id="p-role"></p>
-  <h2 id="p-title"></h2>
-  <div class="p-media" id="p-media"></div>
-  <div class="p-thumbs" id="p-thumbs"></div>
-  <div class="p-mind" id="p-mind"></div>
-  <ul class="p-lines" id="p-lines"></ul>
-  <div class="p-links" id="p-links"></div>
-</aside>
-
 <!-- pied de page -->
 <footer class="wrap" id="footer">
   <div>© <span id="year"></span> Clément Agbalenyo · Portfolio · <a href="/links/">Liens &amp; réseaux</a></div>
@@ -512,86 +461,6 @@ const CONFIG = {
   email:    "me@clementagbalenyokokou.fr",
   linkedin: "https://www.linkedin.com/in/cl%C3%A9ment-kokou-agbalenyo-123304342/",
   github:   "https://github.com/ashbornarise"
-};
-
-/* =====================================================================
-   DÉTAILS PROJETS (3 à 5 lignes max au clic + liens optionnels)
-   ===================================================================== */
-const PROJECTS = {
-  apis:{role:"Projet phare",title:"APIS — robot autonome",media:"assets/apis-hero.jpg",
-    detail:{
-      "Conception":["CAO paramétrique par code (CadQuery)","Cotes dans un dictionnaire — tout se régénère","Ø60 × 35 mm, 27 corps"],
-      "Choix":["Voie 75 mm hors-tout","Roue 6,5 mm → 1 mm de jeu","Moteurs N20 (tiennent dans Ø56)"],
-      "Tests":["Détection d'interférences","Jeux vérifiés","Masse & centre de gravité calculés"],
-      "Résultats":["Masse ≈ 86,5 g","CG derrière l'axe → stable","Bascule si freinage > 0,75 m/s²"]
-    },lines:[
-    "Robot Ø60 mm conçu en CAO paramétrique par code (CadQuery / OpenCascade).",
-    "Vérification simulée : interférences, jeux, masse ≈ 86,5 g, centre de gravité, basculement.",
-  ],links:[]},
-  bras:{role:"Chef de projet",title:"Bras robotique « NESSO »",media:["assets/proj-bras.jpg","assets/proj-nesso-app1.jpg","assets/proj-nesso-app2.jpg","assets/proj-nesso-app3.jpg"],
-    detail:{
-      "Architecture":["Arduino Mega — 7 servos + sécurité","ESP32 — WiFi + WebSocket","Serveur Python FastAPI","App Flutter + jumeau 3D"],
-      "Choix":["Firmware unique (base fixe / mobile)","4× MG995 (force) + 3× MG90S","Protocole JSON ligne par ligne"],
-      "Sécurité":["Priorité Python > App (verrou 5 s)","Watchdog matériel","Pick & place automatique"]
-    },lines:[
-    "Bras 5 DOF (base mobile ou fixe) avec caméra.",
-    "App Flutter de contrôle par joystick et interface de visualisation 3D.",
-  ],links:[]},
-  relaxvest:{role:"Mécatronique",title:"RelaxVest",media:["assets/proj-relax.jpg","assets/proj-relax-app.jpg","assets/proj-relax-app2.jpg","assets/proj-relax-app3.jpg"],
-    detail:{
-      "Matériel":["Carte ESP32","12 moteurs de vibration","Boîtier imprimé 3D + batterie"],
-      "App":["Flutter (Android)","Modes : intensité, durée","Distribuée via Firebase"],
-      "Logique":["Séquences haptiques paramétrables","Contrôle tactile par zones","Rappels séance & batterie"],
-      "Usage":["Détente / relaxation","Séances enregistrées","Retour haptique"]
-    },lines:[
-    "Gilet de relaxation à 12 moteurs pilotés.",
-    "Carte ESP32 et application Flutter.",
-  ],links:[]},
-  cnc:{role:"Maintenance",title:"Remise en service d'un tour CNC",media:["assets/proj-cnc.jpg","assets/proj-cnc-sim.jpg"],
-    detail:{
-      "Diagnostic":["Lecture des alarmes (ALM510, G18…)","Contrôle pupitre & axes","Mesure des pièces (métrologie)"],
-      "Remise en état":["Réparation mécanique","Réparation électronique","Retour à la production"],
-      "Outil créé":["Simulateur de tour (GSK980TB3)","Vérif du G-code avant usinage","Vue 2D/3D, alarmes simulées"],
-      "Résultats":["Machine remise en service","Programmes validés avant copeaux","Moins de risques de collision"]
-    },lines:[
-    "Diagnostic complet de la machine.",
-    "Réparation mécanique et électronique.",
-  ],links:[]},
-  esig:{role:"Développement web",title:"Application web de l'atelier ESIG",media:"assets/proj-esig.jpg",
-    detail:{
-      "But":["Gérer l'atelier universitaire","TP, machines, inventaire"],
-      "Conception":["Application web","Authentification + mode visiteur","Base de données"],
-      "Fonctions":["Suivi des machines","Inventaire du stock","Tableaux de bord"]
-    },lines:[
-    "Outil numérique pour la gestion de l'atelier.",
-    "Interface web dédiée aux usages réels.",
-  ],links:[]},
-  tour:{role:"Réalisation",title:"Tour CNC remis en service",lines:[
-    "Machine diagnostiquée et réparée.",
-    "Remise en production validée.",
-  ],links:[]},
-  fraiseuse:{role:"Réalisation",title:"Diagnostic d'une fraiseuse",lines:[
-    "Expertise de l'état de la machine.",
-    "Plan de remise en état chiffré.",
-  ],links:[]},
-  validateur:{role:"Réalisation",title:"Validateur de programmes CNC",lines:[
-    "Vérification automatique du G-code.",
-    "Détection d'erreurs avant usinage.",
-    "Écrit en Python.",
-  ],links:[]},
-  crm:{role:"Réalisation",title:"CRM + site + facturation",lines:[
-    "Suite numérique complète pour une activité.",
-    "Gestion clients, vitrine et facturation.",
-    "PageSpeed 91/98.",
-  ],links:[]},
-  "relaxvest-pro":{role:"Réalisation",title:"RelaxVest",lines:[
-    "Gilet de relaxation connecté livré.",
-    "ESP32, Flutter, 12 moteurs.",
-  ],links:[]},
-  swug:{role:"Réalisation",title:"Meetup SWUG Togo",lines:[
-    "Organisation d'un meetup SolidWorks User Group.",
-    "Animation de la communauté locale.",
-  ],links:[]},
 };
 
 /* =====================================================================
@@ -664,76 +533,6 @@ if(!reduce){
     if(card && !card.contains(e.relatedTarget)) card.style.transform="";
   });
 }
-
-/* =====================================================================
-   PANNEAU DÉTAIL PROJET
-   ===================================================================== */
-const overlay=document.getElementById("overlay");
-const panel=document.getElementById("panel");
-let lastFocus=null;
-
-function openPanel(key){
-  const p=PROJECTS[key]; if(!p) return;
-  lastFocus=document.activeElement;
-  document.getElementById("p-role").textContent=p.role||"";
-  document.getElementById("p-title").textContent=p.title||"";
-  const pm=document.getElementById("p-media");
-  const thumbs=document.getElementById("p-thumbs");
-  const medias = Array.isArray(p.media) ? p.media : (p.media ? [p.media] : []);
-  const showMain=(src)=>{ pm.style.backgroundImage=`url("${src}")`; pm.style.backgroundSize="contain"; pm.style.backgroundRepeat="no-repeat"; pm.style.backgroundPosition="center"; };
-  thumbs.innerHTML="";
-  if(medias.length){ showMain(medias[0]); } else { pm.style.backgroundImage=""; }
-  if(medias.length>1){
-    medias.forEach((src,i)=>{
-      const btn=document.createElement("button");
-      btn.type="button"; btn.style.backgroundImage=`url("${src}")`;
-      btn.setAttribute("aria-label","Voir l'image "+(i+1));
-      if(i===0) btn.classList.add("active");
-      btn.addEventListener("click",()=>{ showMain(src); [...thumbs.children].forEach(c=>c.classList.remove("active")); btn.classList.add("active"); });
-      thumbs.appendChild(btn);
-    });
-  }
-  // explication : carte mentale si p.detail, sinon liste simple
-  const ul=document.getElementById("p-lines");
-  const mindBox=document.getElementById("p-mind");
-  if(p.detail){ ul.innerHTML=""; buildMind(mindBox, p.detail); }
-  else {
-    mindBox.innerHTML=""; ul.innerHTML="";
-    (p.lines||[]).slice(0,5).forEach(l=>{const li=document.createElement("li");li.textContent=l;ul.appendChild(li);});
-  }
-  const lk=document.getElementById("p-links"); lk.innerHTML="";
-  (p.links||[]).forEach(([label,href])=>{ if(!href)return; const a=document.createElement("a");a.className="neo";a.href=href;a.target="_blank";a.rel="noopener";a.textContent=label;lk.appendChild(a);});
-  overlay.classList.add("open"); panel.classList.add("open");
-  document.getElementById("panelClose").focus();
-}
-function buildMind(box, detail){
-  box.replaceChildren();
-  Object.entries(detail).forEach(([category, items], index)=>{
-    const group=document.createElement("details");
-    if(index===0) group.open=true;
-    const heading=document.createElement("summary");
-    heading.textContent=category;
-    const list=document.createElement("ul");
-    items.forEach(text=>{
-      const item=document.createElement("li");
-      item.textContent=text;
-      list.appendChild(item);
-    });
-    group.append(heading,list);
-    box.appendChild(group);
-  });
-}
-function closePanel(){
-  overlay.classList.remove("open"); panel.classList.remove("open");
-  if(lastFocus) lastFocus.focus();
-}
-document.addEventListener("click",e=>{
-  const card=e.target.closest(".card[data-project]");
-  if(card){ openPanel(card.getAttribute("data-project")); }
-});
-document.getElementById("panelClose").addEventListener("click",closePanel);
-overlay.addEventListener("click",closePanel);
-document.addEventListener("keydown",e=>{ if(e.key==="Escape") closePanel(); });
 
 /* =====================================================================
    LIENS DE CONTACT (masqués si vide)

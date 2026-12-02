@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APIS — robot autonome compact | Clément Agbalenyo</title>
+  <meta name="description" content="Étude du robot autonome APIS : conception paramétrique CadQuery, architecture compacte et vérifications mécaniques simulées.">
+  <link rel="canonical" href="https://clementagbalenyokokou.fr/projets/apis/">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/project.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="APIS — robot autonome compact">
+  <meta property="og:description" content="Conception paramétrique et vérifications d'un robot autonome compact.">
+  <meta property="og:url" content="https://clementagbalenyokokou.fr/projets/apis/">
+  <meta property="og:image" content="https://clementagbalenyokokou.fr/assets/apis-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"CreativeWork","name":"APIS — robot autonome compact","description":"Conception paramétrique et vérifications d'un robot autonome compact.","url":"https://clementagbalenyokokou.fr/projets/apis/","image":"https://clementagbalenyokokou.fr/assets/apis-hero.jpg"}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Clément Agbalenyo</a>
+    <nav class="header-links" aria-label="Navigation principale">
+      <a href="/#ecole-projets">Projets</a>
+      <a href="/#ecole-contact">Contact</a>
+    </nav>
+  </header>
+  <main class="project-main">
+    <p class="breadcrumb"><a href="/#ecole-projets">Portfolio</a> / APIS</p>
+    <article>
+      <div class="project-hero">
+        <div>
+          <p class="eyebrow">Conception mécanique · Robotique</p>
+          <h1>APIS, un robot autonome compact</h1>
+          <p class="lead">Un concept de robot de petit format, conçu en CAO paramétrique et vérifié par simulation pour respecter des contraintes d'encombrement et de stabilité.</p>
+        </div>
+        <figure class="project-cover">
+          <img src="/assets/apis-hero.jpg" alt="Vue du robot compact APIS conçu en CAO" fetchpriority="high">
+        </figure>
+      </div>
+
+      <dl class="project-facts">
+        <div class="fact"><dt>Conception</dt><dd>CadQuery / OpenCascade</dd></div>
+        <div class="fact"><dt>Encombrement</dt><dd>Ø 60 × 35 mm</dd></div>
+        <div class="fact"><dt>Modèle</dt><dd>27 corps</dd></div>
+        <div class="fact"><dt>Masse estimée</dt><dd>≈ 86,5 g</dd></div>
+      </dl>
+
+      <div class="project-content">
+        <div>
+          <section>
+            <h2>Le défi</h2>
+            <p>Concevoir un robot autonome qui intègre sa mécanique et ses composants dans un diamètre de 60 mm, tout en vérifiant les jeux, les interférences et la répartition des masses.</p>
+          </section>
+          <section>
+            <h2>La démarche</h2>
+            <p>Le modèle est généré par code avec CadQuery et OpenCascade. Les dimensions paramétriques facilitent les ajustements et la régénération de l'ensemble.</p>
+            <ul>
+              <li>Voie hors-tout de 75 mm et roues de 6,5 mm.</li>
+              <li>Jeu de 1 mm vérifié dans l'assemblage.</li>
+              <li>Contrôle des interférences, de la masse et du centre de gravité.</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Résultats des vérifications</h2>
+            <p>La masse calculée est d'environ 86,5 g. Le centre de gravité se trouve derrière l'axe. La simulation indique un seuil de basculement supérieur à 0,75 m/s²; cette valeur correspond au modèle étudié et non à une mesure en conditions réelles.</p>
+          </section>
+        </div>
+        <aside>
+          <h2>En images</h2>
+          <div class="project-gallery">
+            <figure><img src="/assets/apis-poster.jpg" alt="Illustration technique du projet APIS" loading="lazy"><figcaption>Modèle et composants du projet</figcaption></figure>
+          </div>
+        </aside>
+      </div>
+
+      <section class="project-video">
+        <h2>Présentation du projet</h2>
+        <video controls preload="metadata" poster="/assets/apis-poster.jpg">
+          <source src="/assets/apis.mp4" type="video/mp4">
+          Votre navigateur ne prend pas en charge la lecture vidéo.
+        </video>
+      </section>
+      <nav class="next-steps" aria-label="Liens du projet">
+        <a class="button-link primary" href="/#ecole-projets">Retour aux projets</a>
+        <a class="button-link" href="/projets/bras-robotique/">Projet suivant : NESSO</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">© Clément Agbalenyo · <a href="/links/">Liens &amp; réseaux</a></footer>
+</body>
+</html>
